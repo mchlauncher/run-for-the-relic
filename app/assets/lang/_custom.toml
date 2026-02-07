@@ -1,0 +1,23 @@
+# Custom Language File for Launcher Customizer
+
+[ejs.app]
+title = "중세왕국 유물 쟁탈전"
+
+[ejs.landing]
+mediaGitHubURL = "https://github.com/mchlauncher/run-for-the-relic"
+mediaXURL = "#"
+mediaInstagramURL = "#"
+mediaYouTubeURL = "#"
+mediaDiscordURL = ""
+mediaSoopURL = "#"
+mediaChzzkURL = "#"
+screenshotsTooltip = "스크린샷"
+
+[ejs.settings]
+sourceGithubLink = "https://github.com/mchlauncher/run-for-the-relic"
+supportLink = "https://github.com/mchlauncher/run-for-the-relic/issues"
+
+[ejs.welcome]
+welcomeHeader = "중세왕국 유물 쟁탈전"
+welcomeDescription = ""
+welcomeDescCTA = "[계속] 버튼을 눌러 계속 진행하여 주세요."
